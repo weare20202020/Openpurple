@@ -307,6 +307,20 @@ openpurple/
 
 ---
 
+## Evaluation
+
+Solo-execution baseline (DeepEval 4.3.7, judge: DeepSeek deepseek-chat, 2026-12-03, 4 tasks, 1 run each):
+
+| Task | Task completion | Tool correctness | Answer quality |
+|---|---|---|---|
+| T1: Who is Tesla's CEO? | 1.0 | 1.0 | 1.0 |
+| T2: List repo root files | 1.0 | 1.0 | 0.9 |
+| T3: 200-word CATL intro (webfetch) | 0.95 | 1.0 | 0.7 |
+
+Team task (CATL report, 3 sections) is not measurable via CLI — the CLI process exits after delegation, before the teammate replies. Team baseline needs the persistent TUI.
+
+---
+
 ## Credits / 致谢
 
 OpenPurple is a fork of [OpenCode](https://github.com/anomalyco/opencode) v1.16.0 by Anomaly.  
